@@ -2,17 +2,17 @@
 
 ## Student Information
 
-- Student name:
-- Week:
-- Lab:
-- Date:
+- Student name:Angelina Del Vicario
+- Week:11
+- Lab:11
+- Date:12/2/2026
 
 ## AI Use
 
 Did you use an AI tool for this lab?
 
 - [ ] Yes
-- [ ] No
+- [ *] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
 
@@ -51,3 +51,4 @@ Response:
 Provide any additional information about your use of AI for this lab.
 
 Response:
+No ai tool was used
